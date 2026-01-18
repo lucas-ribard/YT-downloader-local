@@ -1,2 +1,2 @@
 # YT-downloader-local
-local server to downlad yt videos without the unecessary ads
+Local app to download yt videos in mp3 or mp4 without the unnecessary ads
